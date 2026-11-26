@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birtukan G/tsadkan — Full-Stack Web Developer</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={darkMode:'class'}</script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth;font-family:'Plus Jakarta Sans',sans-serif}.mono{font-family:'JetBrains Mono',monospace}
+.bg-grid{background-size:34px 34px;background-image:linear-gradient(to right,rgba(59,130,246,0.08) 1px,transparent 1px),linear-gradient(to bottom,rgba(56,189,248,0.08) 1px,transparent 1px)}
+.blue-glow{background:radial-gradient(circle,rgba(37,99,235,0.28) 0%,rgba(56,189,248,0.15) 45%,transparent 72%)}
+.glow-card{transition:all .35s cubic-bezier(.4,0,.2,1);position:relative}
+.glow-card:hover{transform:translateY(-7px);box-shadow:0 15px 40px -10px rgba(37,99,235,0.55),0 0 25px 2px rgba(56,189,248,0.35);border-color:rgba(56,189,248,0.9)!important}
+</style>
+</head>
+<body class="bg-slate-50 dark:bg-[#040814] text-slate-900 dark:text-white antialiased bg-grid overflow-x-hidden transition-colors duration-300">
+
+<!-- VIDEO #1 ELECTRIC BLUE AMBIENT GLOW -->
+<div class="fixed top-0 left-1/2 -translate-x-1/2 w-[950px] h-[620px] blue-glow pointer-events-none -z-10"></div>
+
+<!-- FLOATING GLASS PILL NAVBAR -->
+<header class="fixed top-5 left-1/2 -translate-x-1/2 z-40 w-[94%] max-w-3xl">
+  <nav class="backdrop-blur-xl bg-white/85 dark:bg-[#070E20]/85 border border-slate-300/80 dark:border-blue-500/35 rounded-full px-5 py-3 flex items-center justify-between shadow-[0_0_30px_rgba(37,99,235,0.25)]">
+    <a href="#home" class="flex items-center gap-2 font-extrabold text-sm sm:text-base tracking-tight">
+      <span class="w-7 h-7 rounded-full bg-gradient-to-tr from-blue-600 to-sky-400 text-white flex items-center justify-center mono text-xs font-bold">&lt;/&gt;</span>
+      <span>Birtukan<span class="text-sky-400">.Dev</span></span>
+    </a>
+    <div class="flex items-center gap-4 sm:gap-7 text-xs sm:text-sm font-bold">
+      <a href="#home" class="hover:text-sky-400 transition">Home</a>
+      <a href="#skills" class="hover:text-sky-400 transition">Skills</a>
+      <a href="#projects" class="hover:text-sky-400 transition">Projects</a>
+      <a href="#services" class="hover:text-sky-400 transition">Services</a>
+    </div>
+    <button onclick="toggleTheme()" class="bg-slate-100 dark:bg-white/10 px-3 py-1.5 rounded-full text-xs font-bold border border-slate-300 dark:border-white/15">
+      <span id="theme-icon">☀️</span> <span id="theme-text" class="hidden sm:inline">Light</span>
+    </button>
+  </nav>
+</header>
+
+<!-- HERO SECTION (Pure Electric Blue Theme + Full-Stack Skills) -->
+<section id="home" class="pt-36 pb-16 px-6 max-w-6xl mx-auto">
+  <div class="grid lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-7 text-center lg:text-left">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-600 dark:text-sky-300 text-xs font-bold mono mb-6">
+        <span class="w-2 h-2 rounded-full bg-sky-400 animate-ping"></span> Birtukan G/tsadkan • Full-Stack Web Developer
+      </div>
+      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-[1.1] mb-6">
+        Give your business the <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 via-sky-400 to-cyan-300">online presence it deserves.</span>
+      </h1>
+      <p class="text-slate-600 dark:text-slate-400 text-base sm:text-lg leading-relaxed mb-8">
+        I don’t just build websites—I engineer fast, modern full-stack web applications using <strong>React, Node.js, Python, JavaScript, HTML/CSS, and AI Integrations</strong> to help businesses establish credibility and reach more customers.
+      </p>
+      <div class="flex flex-wrap justify-center lg:justify-start gap-4 mb-9">
+        <a href="#projects" class="bg-gradient-to-r from-blue-600 to-sky-500 hover:from-blue-500 hover:to-sky-400 text-white font-extrabold px-8 py-4 rounded-2xl transition shadow-[0_0_30px_rgba(37,99,235,0.5)]">Explore Live Work ↓</a>
+        <a href="#services" class="bg-white dark:bg-[#0A1328] border border-slate-300 dark:border-blue-500/35 font-bold px-6 py-4 rounded-2xl hover:border-sky-400 transition">Services & Solutions</a>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs font-bold text-slate-700 dark:text-slate-300">
+        <div class="bg-white dark:bg-[#0A1328] border border-slate-200 dark:border-blue-500/20 px-3 py-2.5 rounded-xl text-center">✔ Modern UI/UX</div>
+        <div class="bg-white dark:bg-[#0A1328] border border-slate-200 dark:border-blue-500/20 px-3 py-2.5 rounded-xl text-center">✔ 100% Mobile-Ready</div>
+        <div class="bg-white dark:bg-[#0A1328] border border-slate-200 dark:border-blue-500/20 px-3 py-2.5 rounded-xl text-center">✔ Fast & SEO-Ready</div>
+        <div class="bg-white dark:bg-[#0A1328] border border-slate-200 dark:border-blue-500/20 px-3 py-2.5 rounded-xl text-center">✔ Reliable Support</div>
+      </div>
+    </div>
+
+    <!-- Right Column: Glowing Electric-Blue Developer Terminal -->
+    <div class="lg:col-span-5 w-full">
+      <div class="glow-card w-full bg-slate-900 dark:bg-[#070E20] border border-blue-500/40 rounded-3xl p-6 text-left mono text-xs text-slate-300 shadow-[0_0_45px_rgba(37,99,235,0.25)]">
+        <div class="flex items-center justify-between border-b border-white/10 pb-3 mb-4">
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-full bg-rose-500"></span><span class="w-3 h-3 rounded-full bg-amber-400"></span><span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+          </div>
+          <span class="text-[11px] text-sky-400 font-bold">birtukan.fullstack.js</span>
+        </div>
+        <div class="space-y-1.5 leading-relaxed text-xs sm:text-sm mb-6">
+          <div><span class="text-blue-400">const</span> <span class="text-sky-300">developer</span> = {</div>
+          <div class="pl-4">name: <span class="text-emerald-400">'Birtukan G/tsadkan'</span>,</div>
+          <div class="pl-4">role: <span class="text-sky-300">'Full-Stack Web Developer'</span>,</div>
+          <div class="pl-4">frontend: <span class="text-amber-300">['HTML5', 'CSS3', 'JavaScript', 'React']</span>,</div>
+          <div class="pl-4">backend: <span class="text-cyan-300">['Node.js', 'Python', 'AI Integrations']</span>,</div>
+          <div class="pl-4">status: <span class="text-emerald-400">'Online & Ready to Build 🚀'</span></div>
+          <div>};</div>
+        </div>
+        <div class="grid grid-cols-3 gap-2 pt-4 border-t border-white/10 text-center font-sans">
+          <div class="bg-blue-500/10 rounded-xl p-2.5 border border-blue-500/20">
+            <span class="block text-base font-extrabold text-sky-400">100%</span>
+            <span class="text-[10px] text-slate-400">Responsive</span>
+          </div>
+          <div class="bg-blue-500/10 rounded-xl p-2.5 border border-blue-500/20">
+            <span class="block text-base font-extrabold text-blue-400">&lt; 0.8s</span>
+            <span class="text-[10px] text-slate-400">Load Speed</span>
+          </div>
+          <div class="bg-blue-500/10 rounded-xl p-2.5 border border-blue-500/20">
+            <span class="block text-base font-extrabold text-emerald-400">Full-Stack</span>
+            <span class="text-[10px] text-slate-400">Architecture</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CORE FULL-STACK SKILLS BAR (HTML, CSS, JS, React, Python, Node.js, AI Integrations) -->
+<section id="skills" class="py-10 px-6 max-w-6xl mx-auto">
+  <div class="glow-card bg-white dark:bg-[#070E20] border border-slate-200 dark:border-blue-500/30 rounded-3xl p-6 sm:p-8 shadow-xl">
+    <div class="text-center mb-6">
+      <span class="text-xs font-bold uppercase text-sky-400 mono">Core Technical Stack</span>
+      <h2 class="text-xl sm:text-2xl font-extrabold mt-1">Full-Stack Technologies & AI Capabilities</h2>
+    </div>
+    <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3 mono text-xs font-bold text-center">
+      <div class="glow-card bg-slate-50 dark:bg-[#040814] border border-slate-200 dark:border-blue-500/30 py-3.5 px-3 rounded-2xl text-sky-400">⚡ HTML5</div>
+      <div class="glow-card bg-slate-50 dark:bg-[#040814] border border-slate-200 dark:border-blue-500/30 py-3.5 px-3 rounded-2xl text-blue-400">🎨 CSS3 / Tailwind</div>
+      <div class="glow-card bg-slate-50 dark:bg-[#040814] border border-slate-200 dark:border-blue-500/30 py-3.5 px-3 rounded-2xl text-amber-400">🧠 JavaScript</div>
+      <div class="glow-card bg-slate-50 dark:bg-[#040814] border border-slate-200 dark:border-blue-500/30 py-3.5 px-3 rounded-2xl text-cyan-400">⚛️ React.js</div>
+      <div class="glow-card bg-slate-50 dark:bg-[#040814] border border-slate-200 dark:border-blue-500/30 py-3.5 px-3 rounded-2xl text-emerald-400">🟢 Node.js</div>
+      <div class="glow-card bg-slate-50 dark:bg-[#040814] border border-slate-200 dark:border-blue-500/30 py-3.5 px-3 rounded-2xl text-sky-300">🐍 Python</div>
+      <div class="glow-card bg-slate-50 dark:bg-[#040814] border border-slate-200 dark:border-blue-500/30 py-3.5 px-3 rounded-2xl text-blue-300 col-span-2 sm:col-span-1">🤖 AI Integrations</div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED LIVE PROJECTS (Vertical Portrait Cards — Electric Blue Theme) -->
+<section id="projects" class="py-16 px-6 max-w-6xl mx-auto">
+  <div class="text-center max-w-2xl mx-auto mb-14">
+    <span class="text-xs font-bold uppercase text-sky-400 bg-blue-500/10 border border-blue-500/30 px-3.5 py-1.5 rounded-full mono">Interactive Case Studies</span>
+    <h2 class="text-3xl sm:text-5xl font-extrabold mt-4 mb-3">Selected Live Work</h2>
+    <p class="text-slate-600 dark:text-slate-400 text-sm">Click anywhere on any project card below to launch and test the live application.</p>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-8">
+    <!-- PULSE AI -->
+    <a href="https://ai-pulse-saas.netlify.app/" target="_blank" class="glow-card group bg-white dark:bg-[#070E20] border border-slate-200 dark:border-blue-500/30 rounded-3xl overflow-hidden flex flex-col justify-between shadow-2xl">
+      <div>
+        <div class="bg-slate-900 px-4 py-2.5 flex items-center justify-between border-b border-white/10 mono text-[10px] text-slate-400">
+          <div class="flex gap-1.5"><span class="w-2 h-2 rounded-full bg-rose-500"></span><span class="w-2 h-2 rounded-full bg-amber-400"></span><span class="w-2 h-2 rounded-full bg-emerald-400"></span></div>
+          <span class="text-sky-400">pulse-ai-saas.netlify.app</span>
+        </div>
+        <div class="relative h-48 overflow-hidden bg-slate-950">
+          <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <span class="absolute top-3 left-3 bg-blue-600 text-white text-[10px] font-bold px-3 py-1 rounded-full mono">AI SaaS Platform</span>
+        </div>
+        <div class="p-6">
+          <span class="text-[11px] font-bold text-sky-400 mono">SOLVES: Support Overload</span>
+          <h3 class="text-xl font-extrabold mt-1 mb-2 group-hover:text-sky-400 transition">PulseAI — Support Automation</h3>
+          <p class="text-slate-600 dark:text-slate-400 text-xs leading-relaxed mb-4">
+            Dark-mode SaaS platform featuring a live LLM AI chat simulator, interactive ROI cost-savings slider, and domain-validated onboarding.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mono text-[10px]">
+            <span class="bg-blue-500/10 text-sky-300 px-2.5 py-1 rounded-md">AI Integration</span>
+            <span class="bg-blue-500/10 text-sky-300 px-2.5 py-1 rounded-md">JavaScript</span>
+            <span class="bg-blue-500/10 text-sky-300 px-2.5 py-1 rounded-md">Tailwind CSS</span>
+          </div>
+        </div>
+      </div>
+      <div class="px-6 pb-6">
+        <div class="w-full bg-gradient-to-r from-blue-600 to-sky-500 text-white font-extrabold py-3 rounded-xl text-xs text-center shadow-lg">Launch Live Site ↗</div>
+      </div>
+    </a>
+
+    <!-- LUMINA DENTAL -->
+    <a href="https://booking-at-lumina.netlify.app/" target="_blank" class="glow-card group bg-white dark:bg-[#070E20] border border-slate-200 dark:border-blue-500/30 rounded-3xl overflow-hidden flex flex-col justify-between shadow-2xl">
+      <div>
+        <div class="bg-slate-900 px-4 py-2.5 flex items-center justify-between border-b border-white/10 mono text-[10px] text-slate-400">
+          <div class="flex gap-1.5"><span class="w-2 h-2 rounded-full bg-rose-500"></span><span class="w-2 h-2 rounded-full bg-amber-400"></span><span class="w-2 h-2 rounded-full bg-emerald-400"></span></div>
+          <span class="text-sky-400">booking-at-lumina.netlify.app</span>
+        </div>
+        <div class="relative h-48 overflow-hidden bg-slate-950">
+          <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <span class="absolute top-3 left-3 bg-sky-500 text-slate-950 text-[10px] font-extrabold px-3 py-1 rounded-full mono">Booking Engine</span>
+        </div>
+        <div class="p-6">
+          <span class="text-[11px] font-bold text-sky-400 mono">SOLVES: Manual Phone Booking</span>
+          <h3 class="text-xl font-extrabold mt-1 mb-2 group-hover:text-sky-400 transition">Lumina Dental Studio NY</h3>
+          <p class="text-slate-600 dark:text-slate-400 text-xs leading-relaxed mb-4">
+            Instant clinic appointment scheduler with category filtering, specialist selection, Before/After smile slider, and booking pass generation.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mono text-[10px]">
+            <span class="bg-blue-500/10 text-sky-300 px-2.5 py-1 rounded-md">Booking Logic</span>
+            <span class="bg-blue-500/10 text-sky-300 px-2.5 py-1 rounded-md">Before/After</span>
+            <span class="bg-blue-500/10 text-sky-300 px-2.5 py-1 rounded-md">Light/Dark</span>
+          </div>
+        </div>
+      </div>
+      <div class="px-6 pb-6">
+        <div class="w-full bg-gradient-to-r from-sky-500 to-cyan-400 text-slate-950 font-extrabold py-3 rounded-xl text-xs text-center shadow-lg">Launch Live Site ↗</div>
+      </div>
+    </a>
+
+    <!-- AURA STORE -->
+    <a href="https://at-aura-store.netlify.app/" target="_blank" class="glow-card group bg-white dark:bg-[#070E20] border border-slate-200 dark:border-blue-500/30 rounded-3xl overflow-hidden flex flex-col justify-between shadow-2xl">
+      <div>
+        <div class="bg-slate-900 px-4 py-2.5 flex items-center justify-between border-b border-white/10 mono text-[10px] text-slate-400">
+          <div class="flex gap-1.5"><span class="w-2 h-2 rounded-full bg-rose-500"></span><span class="w-2 h-2 rounded-full bg-amber-400"></span><span class="w-2 h-2 rounded-full bg-emerald-400"></span></div>
+          <span class="text-sky-400">at-aura-store.netlify.app</span>
+        </div>
+        <div class="relative h-48 overflow-hidden bg-slate-950">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <span class="absolute top-3 left-3 bg-blue-500 text-white text-[10px] font-extrabold px-3 py-1 rounded-full mono">E-Commerce Store</span>
+        </div>
+        <div class="p-6">
+          <span class="text-[11px] font-bold text-sky-400 mono">SOLVES: Checkout Drop-Off</span>
+          <h3 class="text-xl font-extrabold mt-1 mb-2 group-hover:text-sky-400 transition">AURA — Tech & Gear Store</h3>
+          <p class="text-slate-600 dark:text-slate-400 text-xs leading-relaxed mb-4">
+            Custom e-commerce experience featuring product color customization, slide-out cart drawer, free-shipping bar, Luhn card check, and order tracker.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mono text-[10px]">
+            <span class="bg-blue-500/10 text-sky-300 px-2.5 py-1 rounded-md">Slide Cart</span>
+            <span class="bg-blue-500/10 text-sky-300 px-2.5 py-1 rounded-md">Luhn Check</span>
+            <span class="bg-blue-500/10 text-sky-300 px-2.5 py-1 rounded-md">Order Tracker</span>
+          </div>
+        </div>
+      </div>
+      <div class="px-6 pb-6">
+        <div class="w-full bg-gradient-to-r from-blue-600 to-sky-500 text-white font-extrabold py-3 rounded-xl text-xs text-center shadow-lg">Launch Live Site ↗</div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- PROFESSIONAL SERVICES & DIGITAL SOLUTIONS -->
+<section id="services" class="py-16 px-6 max-w-6xl mx-auto">
+  <div class="text-center max-w-2xl mx-auto mb-14">
+    <span class="text-xs font-bold uppercase text-sky-400 bg-blue-500/10 border border-blue-500/30 px-3.5 py-1.5 rounded-full mono">Your Business, Our Digital Solutions</span>
+    <h2 class="text-3xl sm:text-5xl font-extrabold mt-4 mb-3">Custom Web Solutions I Build</h2>
+    <p class="text-slate-600 dark:text-slate-400 text-sm">Tailored, SEO-friendly, and mobile-responsive applications engineered for every industry.</p>
+  </div>
+
+  <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+    <div class="glow-card bg-white dark:bg-[#070E20] border border-slate-200 dark:border-blue-500/25 rounded-3xl p-6 shadow-xl">
+      <div class="w-10 h-10 rounded-xl bg-blue-500/15 text-sky-400 flex items-center justify-center text-lg mb-4">🏢</div>
+      <h3 class="text-lg font-extrabold mb-2">Business & Company Sites</h3>
+      <p class="text-slate-600 dark:text-slate-400 text-xs leading-relaxed">Professional corporate websites, SaaS landing pages, and brand portals that build instant authority and generate leads.</p>
+    </div>
+
+    <div class="glow-card bg-white dark:bg-[#070E20] border border-slate-200 dark:border-blue-500/25 rounded-3xl p-6 shadow-xl">
+      <div class="w-10 h-10 rounded-xl bg-blue-500/15 text-sky-400 flex items-center justify-center text-lg mb-4">🛍️</div>
+      <h3 class="text-lg font-extrabold mb-2">E-Commerce & Online Stores</h3>
+      <p class="text-slate-600 dark:text-slate-400 text-xs leading-relaxed">High-converting online shops with custom product filters, slide-out carts, promo engines, and seamless checkout flows.</p>
+    </div>
+
+    <div class="glow-card bg-white dark:bg-[#070E20] border border-slate-200 dark:border-blue-500/25 rounded-3xl p-6 shadow-xl">
+      <div class="w-10 h-10 rounded-xl bg-blue-500/15 text-sky-400 flex items-center justify-center text-lg mb-4">🏨</div>
+      <h3 class="text-lg font-extrabold mb-2">Real Estate, Hotel & Restaurant</h3>
+      <p class="text-slate-600 dark:text-slate-400 text-xs leading-relaxed">Interactive property listings, room reservation systems, and digital menu platforms with instant online booking.</p>
+    </div>
+
+    <div class="glow-card bg-white dark:bg-[#070E20] border border-slate-200 dark:border-blue-500/25 rounded-3xl p-6 shadow-xl">
+      <div class="w-10 h-10 rounded-xl bg-blue-500/15 text-sky-400 flex items-center justify-center text-lg mb-4">🎓</div>
+      <h3 class="text-lg font-extrabold mb-2">Clinic, School & Booking Sites</h3>
+      <p class="text-slate-600 dark:text-slate-400 text-xs leading-relaxed">Automated appointment schedulers for medical clinics, educational portals, salons, and service providers.</p>
+    </div>
+
+    <div class="glow-card bg-white dark:bg-[#070E20] border border-slate-200 dark:border-blue-500/25 rounded-3xl p-6 shadow-xl">
+      <div class="w-10 h-10 rounded-xl bg-blue-500/15 text-sky-400 flex items-center justify-center text-lg mb-4">⚛️</div>
+      <h3 class="text-lg font-extrabold mb-2">React, Node.js & Python Apps</h3>
+      <p class="text-slate-600 dark:text-slate-400 text-xs leading-relaxed">Full-stack web applications, custom dashboards, website redesigns, and fast API-driven architectures.</p>
+    </div>
+
+    <div class="glow-card bg-white dark:bg-[#070E20] border border-slate-200 dark:border-blue-500/25 rounded-3xl p-6 shadow-xl">
+      <div class="w-10 h-10 rounded-xl bg-blue-500/15 text-sky-400 flex items-center justify-center text-lg mb-4">🤖</div>
+      <h3 class="text-lg font-extrabold mb-2">AI Chatbots & SEO Optimization</h3>
+      <p class="text-slate-600 dark:text-slate-400 text-xs leading-relaxed">24/7 smart AI customer support integration and clean, semantic SEO-friendly code that improves search visibility.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="border-t border-slate-200 dark:border-white/10 py-10 text-center text-xs text-slate-500 mt-10">
+  <p>© 2026 Birtukan G/tsadkan • Full-Stack Web Developer • Message me in our platform chat for a free consultation!</p>
+</footer>
+
+<!-- CORNER FLOATING AI WIDGET (Electric Blue) -->
+<div class="fixed bottom-5 right-5 z-50">
+  <div id="ai-win" class="hidden mb-3 w-80 sm:w-96 bg-white dark:bg-[#070E20] border border-slate-300 dark:border-blue-500/50 rounded-3xl shadow-2xl overflow-hidden">
+    <div class="bg-gradient-to-r from-blue-700 to-sky-500 text-white px-4 py-3 flex justify-between items-center">
+      <span class="text-xs font-extrabold">🤖 AI Technical Assistant</span><button onclick="toggleAi()">✕</button>
+    </div>
+    <div id="ai-box" class="h-52 overflow-y-auto p-4 space-y-3 text-xs bg-slate-50 dark:bg-[#040814]">
+      <div class="bg-white dark:bg-[#0A1328] border border-slate-200 dark:border-white/10 rounded-2xl p-3">
+        Hi! 👋 Ask me about Birtukan's full-stack skills (React, Node.js, Python, JS, HTML/CSS, AI), live applications, or custom web solutions!
+      </div>
+    </div>
+    <form onsubmit="askAi(event)" class="p-2.5 bg-white dark:bg-[#070E20] border-t border-slate-200 dark:border-white/10 flex gap-2">
+      <input id="ai-inp" required placeholder="Ask anything..." class="flex-1 bg-slate-100 dark:bg-[#040814] border border-slate-300 dark:border-white/15 rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-sky-400">
+      <button class="bg-gradient-to-r from-blue-600 to-sky-500 text-white font-extrabold px-3.5 py-2 rounded-xl text-xs">Send</button>
+    </form>
+  </div>
+  <button onclick="toggleAi()" class="ml-auto flex items-center gap-2 bg-gradient-to-r from-blue-600 to-sky-500 text-white font-extrabold px-5 py-3.5 rounded-full shadow-[0_0_25px_rgba(37,99,235,0.6)] hover:scale-105 transition">
+    🤖 <span class="text-xs">Ask AI</span>
+  </button>
+</div>
+
+<script>
+function applyTheme(){if(localStorage.getItem('portfolio-theme')==='light')document.documentElement.classList.remove('dark');else document.documentElement.classList.add('dark');const d=document.documentElement.classList.contains('dark');document.getElementById('theme-icon').innerText=d?'☀️':'🌙';document.getElementById('theme-text').innerText=d?'Light':'Dark';}
+function toggleTheme(){document.documentElement.classList.toggle('dark');localStorage.setItem('portfolio-theme',document.documentElement.classList.contains('dark')?'dark':'light');applyTheme();}
+applyTheme();
+function toggleAi(){document.getElementById('ai-win').classList.toggle('hidden');}
+
+const hist=[{
+  role:"system",
+  content:"You are a friendly, natural-sounding AI Assistant on the portfolio of Birtukan G/tsadkan (Full-Stack Web Developer). IMPORTANT RULE: Always reply directly and naturally to the user's latest message! If the user says 'thanks', 'thank you', 'ok', or 'bye', just say 'You are very welcome! Let me know if you need anything else 😊'—do NOT repeat her skills unless asked! Background info only when asked: Birtukan's skills are HTML5, CSS3, Tailwind CSS, JavaScript, React.js, Node.js, Python, and AI Integrations. She builds Business sites, E-Commerce stores, Booking systems, Real Estate/Hotel sites, and AI Chatbots. Do NOT mention prices or project numbers. Keep replies short (1-2 sentences)."
+}];
+
+function cleanAiText(raw){
+  let t=raw.trim();
+  if(t.startsWith("{")){
+    try{const p=JSON.parse(t);if(p.content)return p.content;if(p.tool_calls?.[0]?.function?.arguments)return p.tool_calls[0].function.arguments;}
+    catch(e){const m=t.match(/"arguments"\s*:\s*"([^"]+)"/);if(m?.[1])return m[1];}
+  }
+  return t;
+}
+
+async function askAi(e){
+  e.preventDefault();
+  const inp=document.getElementById('ai-inp'),q=inp.value.trim();
+  if(!q)return;
+  inp.value='';
+  
+  // እዚህ ጋር 'ai-box' ተስተካክሏል!
+  const box=document.getElementById('ai-box');
+  box.innerHTML+=`<div class="flex justify-end"><div class="bg-blue-600 text-white font-bold rounded-2xl p-2.5 max-w-[80%]">${q.replace(/</g,"&lt;")}</div></div>`;
+  const id='t'+Date.now();
+  box.innerHTML+=`<div id="${id}" class="bg-white dark:bg-[#0A1328] rounded-2xl p-2.5 text-slate-400 animate-pulse">Thinking...</div>`;
+  box.scrollTop=box.scrollHeight;
+
+  hist.push({role:"user",content:q});
+  let r="You're very welcome! 😊 Let me know if you have any other questions!";
+  try{
+    const res=await fetch("https://text.pollinations.ai/",{
+      method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({messages:hist,model:"openai"})
+    });
+    if(res.ok) r=cleanAiText(await res.text());
+  }catch(err){}
+
+  hist.push({role:"assistant",content:r});
+
+  document.getElementById(id).innerText=r;
+  document.getElementById(id).classList.remove('animate-pulse','text-slate-400');
+  box.scrollTop=box.scrollHeight;
+}
+</script>
+</body>
+</html>
